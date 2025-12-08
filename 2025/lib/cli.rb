@@ -13,7 +13,9 @@ SOLUTIONS = T.let({
   3 => Solution3,
   4 => Solution4,
   5 => Solution5,
-  6 => Solution6
+  6 => Solution6,
+  7 => Solution7,
+  8 => Solution8
 }, T::Hash[Integer, T.class_of(Solutionable)])
 
 ANSWERS = T.let({
@@ -22,7 +24,9 @@ ANSWERS = T.let({
   3 => ["17193", "171297349921310"],
   4 => ["1549", "8887"],
   5 => ["739", "344486348901788"],
-  6 => ["6343365546996", "11136895955912"]
+  6 => ["6343365546996", "11136895955912"],
+  7 => ["1615", "2"],
+  8 => ["171503", "9069509600"]
 }, T::Hash[Integer, [String, String]])
 
 #: (Problem, T::Boolean) -> String
