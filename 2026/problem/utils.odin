@@ -18,6 +18,8 @@ run :: proc(p: Problem) -> string {
 	switch p.num.day {
 	case 1:
 		return run_1(p)
+	case 2:
+		return run_2(p)
 	case:
 		return "error, problem not found"
 	}
