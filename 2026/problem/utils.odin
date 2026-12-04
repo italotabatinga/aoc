@@ -22,6 +22,8 @@ run :: proc(p: Problem) -> string {
 		return run_2(p)
 	case 3:
 		return run_3(p)
+	case 4:
+		return run_4(p)
 	case:
 		return "error, problem not found"
 	}
